@@ -1,1 +1,0 @@
-information of when elastic agent is not recognised by the fleet server
